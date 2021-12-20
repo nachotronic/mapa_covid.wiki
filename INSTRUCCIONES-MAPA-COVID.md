@@ -12,6 +12,8 @@ https://docs.google.com/spreadsheets/d/1OIby-xRLLhcna34LzDTKUxiCMnklhSycJlJMtDa8
 
 2. Se hace una Tabla dinámica para resumir los datos totales por CCAA. (Los datos que hay en esta hoja! datos son una copia sin uso entre las columnas J y O)
 
+(En la tabla dinámica hay que hacer un filtro de CCAA que sea nada para evitar que aparezcan datos sin CCAA asociada)
+
 3. Esta tabla dinámica se pone en la primera hoja! datos_def_resumen!. Entre las columnas C y G.
 
 4. En las primeras columnas se ponen las coordenadas de las CCAA. Se pueden consultar en la pestaña correspondiente.(Dado que las Canarias están desplazadas de su posición real, su posición se ha estimado.)
@@ -47,7 +49,26 @@ De esta manera podremos buscar la cifra del último día dentro de la serie de t
 e) Estos datos se transportan (copian) a la columna H de la primera hoja!, que recogerá el spreadsheets. Se ha de hacer manualmente, ya que el orden de las CCAA es diferente. 
 
 
+HACER EL MAPA
 
+1. Para llevarlo al datawrapper hay que hacer el truco del Live data cambiando la url para subir los datos del spreadsheet
+
+Hay que cambiar la parte de la URL de describe a upload y donde pone map poner chart: algo parecido a esto 
+
+app.datawrapper.de/chart/YOUR-ID/ upload
+
+Se explica mejor aquí:
+https://academy.datawrapper.de/article/236-how-to-create-a-live-updating-symbol-map-or-choropleth-map
+
+
+2. Poner bonito el mapa y los tooltips
+
+
+
+
+
+
+*Existe un backup del spreadsheets llamado covid_para_mapa_backup por si pasa algo
 
 
 
