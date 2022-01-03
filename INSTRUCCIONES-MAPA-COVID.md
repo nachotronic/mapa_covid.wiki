@@ -22,7 +22,11 @@ https://docs.google.com/spreadsheets/d/1OIby-xRLLhcna34LzDTKUxiCMnklhSycJlJMtDa8
 
 - Se importan los datos de incidencia recogidos por datadista en la hoja! calculos_incidencia
 
-=IMPORTDATA("https://raw.githubusercontent.com/datadista/datasets/master/COVID%2019/ccaa_ia14d.csv"; ",";)
+=IMPORTDATA("https://raw.githubusercontent.com/datadista/datasets/master/COVID%2019/ccaa_ia14d.csv"; ",";"en_us")
+
+*Muy importante poner en_us para que no se estropee las fechas/datos. Esto hace que entienda el formato
+
+
 
 a) Se cambia el formato de la primera columna a fecha. 
 
